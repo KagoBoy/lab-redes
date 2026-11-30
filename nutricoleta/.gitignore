@@ -1,0 +1,3 @@
+# Nunca versionar senhas e dados reais
+.env
+iac/.env
